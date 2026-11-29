@@ -1,0 +1,20 @@
+# Environment variables (API Keys)
+.env
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Runtime / User generated data
+uploads/*
+!uploads/.gitkeep
+faiss_index/*
+!faiss_index/.gitkeep
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
